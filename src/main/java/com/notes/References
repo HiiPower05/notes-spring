@@ -1,3 +1,6 @@
 https://spring.io/guides/gs/accessing-data-jpa
 https://www.geeksforgeeks.org/advance-java/entity-and-repository-in-spring-boot/
 https://docs.spring.io/spring-data/jpa/reference/jpa/query-methods.html
+
+https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html?
+https://docs.spring.io/spring/reference/core/beans/classpath-scanning.html

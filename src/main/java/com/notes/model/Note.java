@@ -1,4 +1,4 @@
-package com.notes.Model;
+package com.notes.model;
 
 import jakarta.persistence.*;
 import org.hibernate.annotations.UpdateTimestamp;
